@@ -1,0 +1,1 @@
+{"version":3,"file":"qr-codes.module.js","sourceRoot":"","sources":["../../src/qr-codes/qr-codes.module.ts"],"names":[],"mappings":";;;;;;;;;AAAA,2CAAwC;AACxC,+DAA0D;AAC1D,yDAAoD;AAM7C,IAAM,aAAa,GAAnB,MAAM,aAAa;CAAG,CAAA;AAAhB,sCAAa;wBAAb,aAAa;IAJzB,IAAA,eAAM,EAAC;QACJ,WAAW,EAAC,CAAC,uCAAiB,CAAC;QAC/B,SAAS,EAAC,CAAC,iCAAc,CAAC;KAC7B,CAAC;GACW,aAAa,CAAG"}
